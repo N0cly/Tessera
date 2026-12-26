@@ -448,7 +448,9 @@
     "audience": "Ce site compte les pages vues, le site de provenance, le type d'appareil et le temps passé, et relève ses erreurs techniques, uniquement pour améliorer le service. Aucun cookie, aucun identifiant, et l'adresse IP n'est pas conservée. Les totaux sont gardés 25 mois, les erreurs 12 mois après la dernière. Votre refus est mémorisé dans votre navigateur ; le signal Global Privacy Control vaut refus.",
     "feedbackTitle": "Aide et retours",
     "feedback": "Votre message, votre adresse email si vous la donnez, la capture jointe, la page, le type d'appareil et les dernières erreurs techniques servent seulement à vous répondre et à corriger le problème. Ils sont effacés 12 mois après la résolution du message, ou avant sur demande.",
-    "none": "Cette instance n'utilise aucun outil de mesure d'audience."
+    "none": "Cette instance n'utilise aucun outil de mesure d'audience.",
+    "accountTitle": "Aide et suivi des comptes",
+    "account": "Si vous avez un compte, l'éditeur peut en consulter la fiche pour vous répondre et vous dépanner : adresse email, date d'inscription, dernière activité, langue, nombre de liens, formule et état de l'abonnement, double authentification activée ou non. Il peut y ajouter une note de suivi et une étiquette, visibles de lui seul. Il ne voit jamais votre mot de passe ni l'adresse de vos liens par cet outil. La note et l'étiquette sont effacées dans les jours qui suivent la suppression du compte, puis restent une trentaine de jours dans nos sauvegardes. Vous pouvez demander à les lire, à les corriger ou à les effacer."
   },
   "seo": {
     "landing": {

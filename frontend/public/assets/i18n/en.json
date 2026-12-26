@@ -448,7 +448,9 @@
     "audience": "This site counts page views, the referring site, the device type and the time spent, and records its technical errors, only to improve the service. No cookie, no identifier, and the IP address is not kept. Totals are kept for 25 months, errors for 12 months after the last one. Your refusal is remembered in your browser; the Global Privacy Control signal counts as a refusal.",
     "feedbackTitle": "Help and feedback",
     "feedback": "Your message, your email address if you give it, the attached screenshot, the page, the device type and the latest technical errors are used only to reply to you and fix the problem. They are deleted 12 months after the message is resolved, or earlier on request.",
-    "none": "This instance uses no audience measurement tool."
+    "none": "This instance uses no audience measurement tool.",
+    "accountTitle": "Account support and follow-up",
+    "account": "If you have an account, the publisher can view its record to reply to you and help you: email address, sign-up date, last activity, language, number of links, plan and subscription status, and whether two-factor authentication is on. They can add a follow-up note and a label, visible only to them. This tool never shows them your password or your links' addresses. The note and label are deleted within days of the account being deleted, then remain in our backups for about thirty days. You can ask to read, correct or delete them."
   },
   "seo": {
     "landing": {
