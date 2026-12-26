@@ -448,7 +448,9 @@
     "audience": "Diese Website zählt Seitenaufrufe, die verweisende Website, den Gerätetyp und die Verweildauer und erfasst ihre technischen Fehler, nur um den Dienst zu verbessern. Keine Cookies, keine Kennungen, und die IP-Adresse wird nicht gespeichert. Summen werden 25 Monate aufbewahrt, Fehler 12 Monate nach dem letzten Auftreten. Deine Ablehnung wird in deinem Browser gespeichert; das Signal Global Privacy Control gilt als Ablehnung.",
     "feedbackTitle": "Hilfe und Feedback",
     "feedback": "Deine Nachricht, deine E-Mail-Adresse, falls du sie angibst, der angehängte Screenshot, die Seite, der Gerätetyp und die letzten technischen Fehler dienen nur dazu, dir zu antworten und das Problem zu beheben. Sie werden 12 Monate nach der Klärung der Nachricht gelöscht, auf Anfrage auch früher.",
-    "none": "Diese Instanz verwendet kein Werkzeug zur Reichweitenmessung."
+    "none": "Diese Instanz verwendet kein Werkzeug zur Reichweitenmessung.",
+    "accountTitle": "Support und Betreuung von Konten",
+    "account": "Wenn du ein Konto hast, kann der Herausgeber dessen Übersicht einsehen, um dir zu antworten und zu helfen: E-Mail-Adresse, Registrierungsdatum, letzte Aktivität, Sprache, Anzahl der Links, Tarif und Abostatus sowie ob die Zwei-Faktor-Authentifizierung aktiv ist. Er kann eine Notiz und ein Etikett hinzufügen, die nur er sieht. Dieses Werkzeug zeigt ihm nie dein Passwort oder die Adressen deiner Links. Notiz und Etikett werden wenige Tage nach der Löschung des Kontos gelöscht und bleiben danach noch etwa dreißig Tage in unseren Sicherungen. Du kannst verlangen, sie zu lesen, zu berichtigen oder zu löschen."
   },
   "seo": {
     "landing": {

@@ -448,7 +448,9 @@
     "audience": "Questo sito conta le pagine viste, il sito di provenienza, il tipo di dispositivo e il tempo trascorso, e registra i propri errori tecnici, solo per migliorare il servizio. Nessun cookie, nessun identificatore, e l'indirizzo IP non viene conservato. I totali sono conservati per 25 mesi, gli errori per 12 mesi dopo l'ultimo. Il tuo rifiuto è memorizzato nel browser; il segnale Global Privacy Control vale come rifiuto.",
     "feedbackTitle": "Aiuto e commenti",
     "feedback": "Il tuo messaggio, la tua email se la indichi, lo screenshot allegato, la pagina, il tipo di dispositivo e gli ultimi errori tecnici servono solo a risponderti e a correggere il problema. Sono cancellati 12 mesi dopo la risoluzione del messaggio, o prima su richiesta.",
-    "none": "Questa istanza non usa alcuno strumento di misurazione del pubblico."
+    "none": "Questa istanza non usa alcuno strumento di misurazione del pubblico.",
+    "accountTitle": "Assistenza e gestione degli account",
+    "account": "Se hai un account, l'editore può consultarne la scheda per risponderti e aiutarti: email, data di iscrizione, ultima attività, lingua, numero di link, piano e stato dell'abbonamento, e se l'autenticazione a due fattori è attiva. Può aggiungere una nota e un'etichetta, visibili solo a lui. Questo strumento non gli mostra mai la tua password né l'indirizzo dei tuoi link. La nota e l'etichetta vengono cancellate nei giorni successivi all'eliminazione dell'account e restano poi una trentina di giorni nei nostri backup. Puoi chiedere di leggerle, correggerle o cancellarle."
   },
   "seo": {
     "landing": {
