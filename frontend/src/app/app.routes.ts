@@ -29,6 +29,10 @@ export const routes: Routes = [
   },
   ...localizedPublic,
   {
+    path: 'privacy',
+    loadComponent: () => import('./privacy/privacy').then((m) => m.PrivacyComponent),
+  },
+  {
     path: 'login',
     loadComponent: () => import('./login/login').then((m) => m.LoginComponent),
   },

@@ -37,6 +37,17 @@ final class FeatureFlagsTest extends TestCase
             'billingEnabled' => false,
             'demoResetHours' => 1,
             'githubUrl' => 'https://gh.test/x',
+            'regieKit' => null,
         ], $f->clientConfig());
+    }
+
+    public function testRegieKitNeedsBothUrlAndKey(): void
+    {
+        self::assertNull((new FeatureFlags(false, false, 1, 5, null))->clientConfig()['regieKit']);
+        self::assertNull((new FeatureFlags(false, false, 1, 5, null, 'https://kit.test/kit.js', ''))->clientConfig()['regieKit']);
+        self::assertSame(
+            ['url' => 'https://kit.test/kit.js', 'key' => 'rk_test'],
+            (new FeatureFlags(false, false, 1, 5, null, 'https://kit.test/kit.js', 'rk_test'))->clientConfig()['regieKit'],
+        );
     }
 }

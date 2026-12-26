@@ -86,6 +86,7 @@ Set these in the root `.env` (compose-level overrides) unless noted otherwise:
 | `APP_SECRET` / `JWT_PASSPHRASE` | Symfony + JWT secrets — change in production |
 | `DEMO_MODE` | `false` for normal self-host; `true` only for a public demo |
 | `BILLING_ENABLED` | `false` — subscriptions are disabled in the OSS build |
+| `REGIE_KIT_URL` / `REGIE_KIT_KEY` | Optional cookieless audience, error and feedback script of the operator. Empty (default) loads nothing |
 | `GEOIP_DATABASE_PATH` | Path to a manually-provided GeoLite2-Country.mmdb (optional; set in `backend/.env`) |
 
 The root `.env` is gitignored — commit nothing secret. Backend application defaults

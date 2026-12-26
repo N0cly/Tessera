@@ -15,6 +15,9 @@ use Symfony\Component\DependencyInjection\Attribute\Autowire;
  *  - BILLING_ENABLED: paid subscriptions. OFF by default and a SEPARATE flag, so
  *    demo and self-host both run with no revenue surface until explicitly turned
  *    on (and Paddle configured).
+ *
+ * REGIE_KIT_URL + REGIE_KIT_KEY: optional audience/errors/feedback script of the
+ * operator. Both empty by default, so a self-hosted instance never reports to anyone.
  */
 final class FeatureFlags
 {
@@ -29,6 +32,10 @@ final class FeatureFlags
         private readonly int $demoLinkQuota,
         #[Autowire('%env(default::DEMO_GITHUB_URL)%')]
         private readonly ?string $githubUrl,
+        #[Autowire('%env(default::REGIE_KIT_URL)%')]
+        private readonly ?string $regieKitUrl = null,
+        #[Autowire('%env(default::REGIE_KIT_KEY)%')]
+        private readonly ?string $regieKitKey = null,
     ) {
     }
 
@@ -71,6 +78,7 @@ final class FeatureFlags
             'billingEnabled' => $this->billingEnabled,
             'demoResetHours' => $this->demoResetHours(),
             'githubUrl' => $this->githubUrl(),
+            'regieKit' => $this->regieKitUrl && $this->regieKitKey ? ['url' => $this->regieKitUrl, 'key' => $this->regieKitKey] : null,
         ];
     }
 }

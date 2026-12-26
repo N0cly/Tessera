@@ -442,6 +442,14 @@
       }
     }
   },
+  "privacy": {
+    "title": "Privacy",
+    "audienceTitle": "Audience measurement and errors",
+    "audience": "This site counts page views, the referring site, the device type and the time spent, and records its technical errors, only to improve the service. No cookie, no identifier, and the IP address is not kept. Totals are kept for 25 months, errors for 12 months after the last one. Your refusal is remembered in your browser; the Global Privacy Control signal counts as a refusal.",
+    "feedbackTitle": "Help and feedback",
+    "feedback": "Your message, your email address if you give it, the attached screenshot, the page, the device type and the latest technical errors are used only to reply to you and fix the problem. They are deleted 12 months after the message is resolved, or earlier on request.",
+    "none": "This instance uses no audience measurement tool."
+  },
   "seo": {
     "landing": {
       "title": "Tessera — dynamic QR codes you own",

@@ -442,6 +442,14 @@
       }
     }
   },
+  "privacy": {
+    "title": "Confidentialité",
+    "audienceTitle": "Mesure d'audience et erreurs",
+    "audience": "Ce site compte les pages vues, le site de provenance, le type d'appareil et le temps passé, et relève ses erreurs techniques, uniquement pour améliorer le service. Aucun cookie, aucun identifiant, et l'adresse IP n'est pas conservée. Les totaux sont gardés 25 mois, les erreurs 12 mois après la dernière. Votre refus est mémorisé dans votre navigateur ; le signal Global Privacy Control vaut refus.",
+    "feedbackTitle": "Aide et retours",
+    "feedback": "Votre message, votre adresse email si vous la donnez, la capture jointe, la page, le type d'appareil et les dernières erreurs techniques servent seulement à vous répondre et à corriger le problème. Ils sont effacés 12 mois après la résolution du message, ou avant sur demande.",
+    "none": "Cette instance n'utilise aucun outil de mesure d'audience."
+  },
   "seo": {
     "landing": {
       "title": "Tessera — des QR codes dynamiques qui vous appartiennent",

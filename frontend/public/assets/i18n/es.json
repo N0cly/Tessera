@@ -442,6 +442,14 @@
       }
     }
   },
+  "privacy": {
+    "title": "Privacidad",
+    "audienceTitle": "Medición de audiencia y errores",
+    "audience": "Este sitio cuenta las páginas vistas, el sitio de procedencia, el tipo de dispositivo y el tiempo de visita, y registra sus errores técnicos, solo para mejorar el servicio. Sin cookies, sin identificadores, y la dirección IP no se conserva. Los totales se guardan 25 meses y los errores 12 meses después del último. Tu rechazo se recuerda en tu navegador; la señal Global Privacy Control equivale a un rechazo.",
+    "feedbackTitle": "Ayuda y comentarios",
+    "feedback": "Tu mensaje, tu correo si lo indicas, la captura adjunta, la página, el tipo de dispositivo y los últimos errores técnicos solo sirven para responderte y corregir el problema. Se eliminan 12 meses después de resolver el mensaje, o antes si lo pides.",
+    "none": "Esta instancia no utiliza ninguna herramienta de medición de audiencia."
+  },
   "seo": {
     "landing": {
       "title": "Tessera — códigos QR dinámicos que son tuyos",

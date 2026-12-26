@@ -15,6 +15,8 @@ export interface AppConfig {
   githubUrl: string;
   /** Demo only: destination host → permanent scannable short URL ({APP_BASE_URL}/r/{slug}). */
   showcaseLinks: Record<string, string>;
+  /** Operator's audience/errors/feedback script; null (default) loads nothing. */
+  regieKit: { url: string; key: string } | null;
 }
 
 const DEFAULTS: AppConfig = {
@@ -23,6 +25,7 @@ const DEFAULTS: AppConfig = {
   demoResetHours: 1,
   githubUrl: 'https://github.com/N0cly/Tessera',
   showcaseLinks: {},
+  regieKit: null,
 };
 
 /**
@@ -42,6 +45,8 @@ export class AppConfigService {
   readonly githubUrl = computed(() => this._config().githubUrl);
   readonly showcaseLinks = computed(() => this._config().showcaseLinks ?? {});
 
+  readonly regieKit = computed(() => this._config().regieKit);
+
   /** APP_INITIALIZER: load the flags before first render. Fails soft to defaults. */
   async load(): Promise<void> {
     try {
@@ -49,8 +54,22 @@ export class AppConfigService {
         this.http.get<AppConfig>(`${environment.apiBaseUrl}/api/config`),
       );
       this._config.set({ ...DEFAULTS, ...cfg });
+      this.loadRegieKit();
     } catch {
       /* keep safe defaults (self-host, no demo, no billing) */
     }
+  }
+
+  /** Async and self-contained: if the script is unreachable, the app never notices. */
+  private loadRegieKit(): void {
+    const kit = this.regieKit();
+    if (!kit) return;
+    const script = document.createElement('script');
+    script.src = kit.url;
+    script.async = true;
+    script.dataset['cle'] = kit.key;
+    script.dataset['couleur'] = '#137a5b';
+    script.dataset['confidentialite'] = '/privacy';
+    document.head.appendChild(script);
   }
 }
