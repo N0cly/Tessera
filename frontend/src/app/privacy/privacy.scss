@@ -1,0 +1,26 @@
+.privacy {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 2rem 1.25rem 6rem;
+  color: var(--color-ink);
+  line-height: 1.6;
+
+  nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  h1,
+  h2 {
+    font-family: var(--font-display);
+  }
+
+  p {
+    color: var(--color-ink-soft);
+  }
+
+  a {
+    color: var(--color-accent-strong);
+  }
+}

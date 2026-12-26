@@ -442,6 +442,14 @@
       }
     }
   },
+  "privacy": {
+    "title": "Datenschutz",
+    "audienceTitle": "Reichweitenmessung und Fehler",
+    "audience": "Diese Website zählt Seitenaufrufe, die verweisende Website, den Gerätetyp und die Verweildauer und erfasst ihre technischen Fehler, nur um den Dienst zu verbessern. Keine Cookies, keine Kennungen, und die IP-Adresse wird nicht gespeichert. Summen werden 25 Monate aufbewahrt, Fehler 12 Monate nach dem letzten Auftreten. Deine Ablehnung wird in deinem Browser gespeichert; das Signal Global Privacy Control gilt als Ablehnung.",
+    "feedbackTitle": "Hilfe und Feedback",
+    "feedback": "Deine Nachricht, deine E-Mail-Adresse, falls du sie angibst, der angehängte Screenshot, die Seite, der Gerätetyp und die letzten technischen Fehler dienen nur dazu, dir zu antworten und das Problem zu beheben. Sie werden 12 Monate nach der Klärung der Nachricht gelöscht, auf Anfrage auch früher.",
+    "none": "Diese Instanz verwendet kein Werkzeug zur Reichweitenmessung."
+  },
   "seo": {
     "landing": {
       "title": "Tessera — dynamische QR-Codes, die dir gehören",

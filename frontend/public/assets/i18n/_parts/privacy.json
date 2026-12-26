@@ -1,0 +1,45 @@
+{
+  "namespace": "privacy",
+  "translations": {
+    "en": {
+      "title": "Privacy",
+      "audienceTitle": "Audience measurement and errors",
+      "audience": "This site counts page views, the referring site, the device type and the time spent, and records its technical errors, only to improve the service. No cookie, no identifier, and the IP address is not kept. Totals are kept for 25 months, errors for 12 months after the last one. Your refusal is remembered in your browser; the Global Privacy Control signal counts as a refusal.",
+      "feedbackTitle": "Help and feedback",
+      "feedback": "Your message, your email address if you give it, the attached screenshot, the page, the device type and the latest technical errors are used only to reply to you and fix the problem. They are deleted 12 months after the message is resolved, or earlier on request.",
+      "none": "This instance uses no audience measurement tool."
+    },
+    "fr": {
+      "title": "Confidentialité",
+      "audienceTitle": "Mesure d'audience et erreurs",
+      "audience": "Ce site compte les pages vues, le site de provenance, le type d'appareil et le temps passé, et relève ses erreurs techniques, uniquement pour améliorer le service. Aucun cookie, aucun identifiant, et l'adresse IP n'est pas conservée. Les totaux sont gardés 25 mois, les erreurs 12 mois après la dernière. Votre refus est mémorisé dans votre navigateur ; le signal Global Privacy Control vaut refus.",
+      "feedbackTitle": "Aide et retours",
+      "feedback": "Votre message, votre adresse email si vous la donnez, la capture jointe, la page, le type d'appareil et les dernières erreurs techniques servent seulement à vous répondre et à corriger le problème. Ils sont effacés 12 mois après la résolution du message, ou avant sur demande.",
+      "none": "Cette instance n'utilise aucun outil de mesure d'audience."
+    },
+    "es": {
+      "title": "Privacidad",
+      "audienceTitle": "Medición de audiencia y errores",
+      "audience": "Este sitio cuenta las páginas vistas, el sitio de procedencia, el tipo de dispositivo y el tiempo de visita, y registra sus errores técnicos, solo para mejorar el servicio. Sin cookies, sin identificadores, y la dirección IP no se conserva. Los totales se guardan 25 meses y los errores 12 meses después del último. Tu rechazo se recuerda en tu navegador; la señal Global Privacy Control equivale a un rechazo.",
+      "feedbackTitle": "Ayuda y comentarios",
+      "feedback": "Tu mensaje, tu correo si lo indicas, la captura adjunta, la página, el tipo de dispositivo y los últimos errores técnicos solo sirven para responderte y corregir el problema. Se eliminan 12 meses después de resolver el mensaje, o antes si lo pides.",
+      "none": "Esta instancia no utiliza ninguna herramienta de medición de audiencia."
+    },
+    "it": {
+      "title": "Privacy",
+      "audienceTitle": "Misurazione del pubblico ed errori",
+      "audience": "Questo sito conta le pagine viste, il sito di provenienza, il tipo di dispositivo e il tempo trascorso, e registra i propri errori tecnici, solo per migliorare il servizio. Nessun cookie, nessun identificatore, e l'indirizzo IP non viene conservato. I totali sono conservati per 25 mesi, gli errori per 12 mesi dopo l'ultimo. Il tuo rifiuto è memorizzato nel browser; il segnale Global Privacy Control vale come rifiuto.",
+      "feedbackTitle": "Aiuto e commenti",
+      "feedback": "Il tuo messaggio, la tua email se la indichi, lo screenshot allegato, la pagina, il tipo di dispositivo e gli ultimi errori tecnici servono solo a risponderti e a correggere il problema. Sono cancellati 12 mesi dopo la risoluzione del messaggio, o prima su richiesta.",
+      "none": "Questa istanza non usa alcuno strumento di misurazione del pubblico."
+    },
+    "de": {
+      "title": "Datenschutz",
+      "audienceTitle": "Reichweitenmessung und Fehler",
+      "audience": "Diese Website zählt Seitenaufrufe, die verweisende Website, den Gerätetyp und die Verweildauer und erfasst ihre technischen Fehler, nur um den Dienst zu verbessern. Keine Cookies, keine Kennungen, und die IP-Adresse wird nicht gespeichert. Summen werden 25 Monate aufbewahrt, Fehler 12 Monate nach dem letzten Auftreten. Deine Ablehnung wird in deinem Browser gespeichert; das Signal Global Privacy Control gilt als Ablehnung.",
+      "feedbackTitle": "Hilfe und Feedback",
+      "feedback": "Deine Nachricht, deine E-Mail-Adresse, falls du sie angibst, der angehängte Screenshot, die Seite, der Gerätetyp und die letzten technischen Fehler dienen nur dazu, dir zu antworten und das Problem zu beheben. Sie werden 12 Monate nach der Klärung der Nachricht gelöscht, auf Anfrage auch früher.",
+      "none": "Diese Instanz verwendet kein Werkzeug zur Reichweitenmessung."
+    }
+  }
+}

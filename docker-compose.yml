@@ -82,6 +82,9 @@ services:
       DEMO_SESSION_RATE_PER_MINUTE: ${DEMO_SESSION_RATE_PER_MINUTE:-5}
       DEMO_SESSION_BURST: ${DEMO_SESSION_BURST:-5}
       DEMO_GITHUB_URL: ${DEMO_GITHUB_URL:-https://github.com/N0cly/Tessera}
+      # Operator's audience/errors/feedback script. Empty = nothing is loaded.
+      REGIE_KIT_URL: ${REGIE_KIT_URL:-}
+      REGIE_KIT_KEY: ${REGIE_KIT_KEY:-}
       # Demo only: seeded links pointing at one of these hosts (exact match) do a
       # REAL 302; everything else in demo shows the interstitial.
       DEMO_REDIRECT_ALLOWLIST: ${DEMO_REDIRECT_ALLOWLIST:-nocly.fr,bongiorno.nocly.fr,dbsky.nocly.fr}

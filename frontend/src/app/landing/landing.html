@@ -223,6 +223,9 @@ docker compose up -d --build</code></pre>
       <a routerLink="/app">{{
         config.demoMode() ? t('common.nav.seeDemo') : t('common.nav.dashboard')
       }}</a>
+      @if (config.regieKit()) {
+        <a routerLink="/privacy">{{ t('privacy.title') }}</a>
+      }
       <app-language-switcher />
     </nav>
   </footer>

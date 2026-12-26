@@ -442,6 +442,14 @@
       }
     }
   },
+  "privacy": {
+    "title": "Privacy",
+    "audienceTitle": "Misurazione del pubblico ed errori",
+    "audience": "Questo sito conta le pagine viste, il sito di provenienza, il tipo di dispositivo e il tempo trascorso, e registra i propri errori tecnici, solo per migliorare il servizio. Nessun cookie, nessun identificatore, e l'indirizzo IP non viene conservato. I totali sono conservati per 25 mesi, gli errori per 12 mesi dopo l'ultimo. Il tuo rifiuto è memorizzato nel browser; il segnale Global Privacy Control vale come rifiuto.",
+    "feedbackTitle": "Aiuto e commenti",
+    "feedback": "Il tuo messaggio, la tua email se la indichi, lo screenshot allegato, la pagina, il tipo di dispositivo e gli ultimi errori tecnici servono solo a risponderti e a correggere il problema. Sono cancellati 12 mesi dopo la risoluzione del messaggio, o prima su richiesta.",
+    "none": "Questa istanza non usa alcuno strumento di misurazione del pubblico."
+  },
   "seo": {
     "landing": {
       "title": "Tessera — QR code dinamici che sono tuoi",

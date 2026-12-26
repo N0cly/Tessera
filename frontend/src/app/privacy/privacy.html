@@ -1,0 +1,17 @@
+<main class="privacy" *transloco="let t">
+  <nav>
+    <a routerLink="/">← Tessera</a>
+    <app-language-switcher />
+  </nav>
+  <h1>{{ t('privacy.title') }}</h1>
+  @if (config.regieKit()) {
+    <h2>{{ t('privacy.audienceTitle') }}</h2>
+    <p>{{ t('privacy.audience') }}</p>
+    <!-- Text written by the script itself: refuse, or accept again. -->
+    <p><a href="#" data-regie-refus></a></p>
+    <h2>{{ t('privacy.feedbackTitle') }}</h2>
+    <p>{{ t('privacy.feedback') }}</p>
+  } @else {
+    <p>{{ t('privacy.none') }}</p>
+  }
+</main>
